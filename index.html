@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<!-- Specifying the language helps screen readers read the text with correct pronunciation -->
+<html lang="en">
+<head>
+  <!-- SEO & Browser Meta Tags -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>John Doe | Aspiring IT Professional Portfolio</title>
+  <meta name="description" content="Welcome to the personal portfolio of John Doe, an Information Technology student specializing in modern web development and software engineering.">
+  <meta name="keywords" content="John Doe, Portfolio, Web Developer, IT Student, HTML5, Accessibility, SEO">
+  <meta name="author" content="John Doe">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph Meta Tags for Social Media Sharing -->
+  <meta property="og:title" content="John Doe | Personal Portfolio">
+  <meta property="og:description" content="Explore projects, skills, and professional journey of John Doe.">
+  <meta property="og:type" content="website">
+</head>
+<body>
+
+  <!-- Skip Link: Allows keyboard-only users to bypass navigation and jump straight to content -->
+  <a href="#main-content" style="position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden;">Skip to main content</a>
+
+  <!-- Header section containing branding and primary navigation -->
+  <header role="banner">
+    <h1>John Doe</h1>
+    <p>Information Technology Student &amp; Web Developer</p>
+    
+    <!-- Navigation landmark with an accessible label to distinguish it from other navs -->
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <hr>
+
+  <!-- Main content area. id matches the skip-link target -->
+  <main id="main-content">
+    
+    <!-- Hero Section introducing the user -->
+    <section aria-labelledby="hero-heading">
+      <h2 id="hero-heading">Welcome to My Professional Portfolio</h2>
+      <p>Hello! I am a passionate Information Technology student dedicated to building accessible, high-performing, and user-friendly web experiences.</p>
+      <p>Currently seeking internship opportunities to apply my technical knowledge and solve real-world problems.</p>
+      
+      <!-- Call to Action Link -->
+      <p>
+        <a href="contact.html" role="button"><strong>Get In Touch</strong></a>
+      </p>
+    </section>
+
+    <hr>
+
+    <!-- Featured Section using Articles -->
+    <section aria-labelledby="featured-heading">
+      <h3 id="featured-heading">Featured Highlights</h3>
+      
+      <article>
+        <h4>Latest Project: Accessible E-Commerce Concept</h4>
+        <p>Developed a fully semantic and screen-reader friendly storefront skeleton using strict modern web standards.</p>
+        <a href="projects.html" aria-label="Read more about my Accessible E-Commerce Project">View Project Details</a>
+      </article>
+
+      <article>
+        <h4>Current Focus: Cloud &amp; Automation</h4>
+        <p>Actively learning cloud infrastructure basics and diving deep into CRM platforms like Salesforce to expand my backend capabilities.</p>
+        <a href="skills.html" aria-label="View all my skills and certifications">View Skills Inventory</a>
+      </article>
+    </section>
+
+  </main>
+
+  <hr>
+
+  <!-- Footer containing copyright and landmark role -->
+  <footer role="contentinfo">
+    <p>&copy; 2026 John Doe. All rights reserved. Built with 100% semantic HTML5.</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Me | John Doe Portfolio</title>
+  <meta name="description" content="Get in touch with John Doe for internship opportunities and technical project collaborations.">
+  <meta name="author" content="John Doe">
+</head>
+<body>
+
+  <a href="#main-content" style="position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden;">Skip to main content</a>
+
+  <header role="banner">
+    <h1>John Doe</h1>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <hr>
+
+  <main id="main-content">
+    <section aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact Me</h2>
+      <p>Please fill out the secure form below to get in touch with me regarding internships, projects, or professional opportunities.</p>
+      
+      <!-- 
+        Accessibility Features for this Form:
+        1. 'aria-required="true"' informs screen readers explicitly of requirements.
+        2. Explicit matching between <label for="..."> and <input id="..."> ensures clicks on labels activate inputs.
+        3. 'autocomplete' tags streamline inputs for assistive software.
+      -->
+      <form action="#" method="POST" novalidate>
+        
+        <!-- Name Field -->
+        <p>
+          <label for="name">Full Name (Required):</label><br>
+          <input 
+            type="text" 
+            id="name" 
+            name="name" 
+            placeholder="e.g., Jane Doe" 
+            required 
+            aria-required="true"
+            autocomplete="name">
+        </p>
+
+        <!-- Email Field -->
+        <p>
+          <label for="email">Email Address (Required):</label><br>
+          <input 
+            type="email" 
+            id="email" 
+            name="email" 
+            placeholder="e.g., jane.doe@example.com" 
+            required 
+            aria-required="true"
+            autocomplete="email">
+        </p>
+
+        <!-- Subject Field -->
+        <p>
+          <label for="subject">Subject (Required):</label><br>
+          <input 
+            type="text" 
+            id="subject" 
+            name="subject" 
+            placeholder="Inquiry regarding Internship" 
+            required 
+            aria-required="true">
+        </p>
+
+        <!-- Message Field -->
+        <p>
+          <label for="message">Your Message (Required):</label><br>
+          <textarea 
+            id="message" 
+            name="message" 
+            rows="6" 
+            cols="40" 
+            placeholder="Write your message details here..." 
+            required 
+            aria-required="true"></textarea>
+        </p>
+
+        <!-- Submit Button -->
+        <p>
+          <button type="submit">Send Message</button>
+          <button type="reset">Clear Form</button>
+        </p>
+
+      </form>
+    </section>
+  </main>
+
+  <hr>
+
+  <footer role="contentinfo">
+    <p>&copy; 2026 John Doe. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
